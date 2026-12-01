@@ -26,7 +26,7 @@ Conv2pdf has 24 PDF tools, on its site and through its API: it converts Office d
 
 ## MailProbe
 
-MailProbe checks whether an email address exists and can receive mail, without sending anything to it. Addresses are processed in real time on servers in the EU (France) and are not stored.
+MailProbe checks whether an email address exists and can receive mail, without sending anything to it. Addresses are processed in real time on servers in the EU and are not stored.
 
 [mailprobe.dev](https://mailprobe.dev) · [API](https://mailprobe.dev/api-docs/)
 
