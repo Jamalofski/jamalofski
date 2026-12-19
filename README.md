@@ -1,4 +1,4 @@
-I’m a software architect and fractional CTO in Bordeaux, France, with 20 years in SaaS and banking systems. I make PDFKiln, an open-source replacement for wkhtmltopdf, and build and run three APIs: Conv2pdf, MailProbe and Obsignus. Each one has its own organization, [PDFKiln](https://github.com/pdfkiln), [Conv2pdf](https://github.com/conv2pdf), [MailProbe](https://github.com/mailprobe) and [Obsignus](https://github.com/obsignus), with its integrations and SDKs; this account holds a few other open-source tools.
+I’m a software architect and fractional CTO in Bordeaux, France, with 20 years in SaaS and banking systems. I make [PDFKiln](https://github.com/pdfkiln), an open-source replacement for wkhtmltopdf, and build and run three APIs: [Conv2pdf](https://github.com/conv2pdf), [MailProbe](https://github.com/mailprobe) and [Obsignus](https://github.com/obsignus). Each one has its own GitHub organization, with its integrations and SDKs; this account holds a few other open-source tools.
 
 ## PDFKiln
 
